@@ -1,0 +1,4 @@
+com.empresa.app.App -> com.empresa.app.App:
+# {"fileName":"App.java","id":"sourceFile"}
+    3:3:void <init>() -> <init>
+    6:13:void main(java.lang.String[]) -> main

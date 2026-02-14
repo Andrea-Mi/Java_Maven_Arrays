@@ -1,0 +1,2 @@
+com.empresa.app.App
+com.empresa.app.App: void main(java.lang.String[])
